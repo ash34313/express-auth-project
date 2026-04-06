@@ -4,7 +4,7 @@ const router = express.Router();
 router.get('/', (req, res) => {
     const authHeader = req.headers['authorization'];
     if (authHeader === 'dummy-token') {
-        return res.json({
+        return res.send({
             message: "Welcome to your protected profile!",
             user: "john" 
         });

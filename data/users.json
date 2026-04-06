@@ -2,5 +2,9 @@
   {
     "username": "john",
     "password": "$2b$10$Ixnr2ieUO2FFVZcoYaffe.U8mgsLQsMmxIOlisf8B9p90hEZCiEVa"
+  },
+  {
+    "username": "john2",
+    "password": "$2b$10$P.lz2CMy3DQ1G6peI7yQUuO27mRojMLXPJNPhGaVRjy3nkcb.vaW."
   }
 ]
